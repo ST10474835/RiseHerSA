@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: black;
+    background-color: lightpink;
+    padding: 20px;
+    text-align: center;
+}
+
+header, .page-header {
+    margin-bottom: 20px;
+}
+
+.logo-title h1 {
+    font-size: 2.5em;
+    color: deeppink;
+    margin-bottom: 10px;
+}
+
+.logo-title p {
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.navbar {
+    margin-top: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    background-color: deeppink;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: hotpink;
+    transform: scale(1.05);
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: deeppink;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 10px 0;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: hotpink;
+    transform: scale(1.05);
+}
+
+main h2, main h3 {
+    color: deeppink;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card, .donation-card, .sponsor-card, form {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.service-card img, .donation-card img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid gray;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+footer {
+    background-color: deeppink;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+.social-media img {
+    width: 40px;
+    margin: 10px 5px;
+    transition: 0.3s;
+}
+
+.social-media img:hover {
+    transform: scale(1.2);
+}
+
+.operation-hours p {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.benefits ul, .values ul {
+    list-style: none;
+    margin: 10px 0 20px;
+}
+
+.benefits li, .values li {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+#service-search {
+    padding: 10px;
+    width: 50%;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid gray;
+}
+
+@media (max-width: 768px) {
+    .navbar a {
+        display: block;
+        margin: 8px 0;
+    }
+
+    .service-card, .donation-card, .sponsor-card, form {
+        max-width: 90%;
+        padding: 15px;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+    }
+
+    #service-search {
+        width: 90%;
+    }
+}

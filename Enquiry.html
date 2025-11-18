@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Enquire about RiseHer SA services, volunteering, or sponsorship opportunities. Submit your enquiry online.">
+    <meta name="keywords" content="enquiry, NGO, RiseHer SA, volunteering, sponsorship, services">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiry | RiseHer SA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="page-header">
+    <div class="logo-title">
+        <h1>Enquiry Form</h1>
+        <p>Ask us about volunteering, services, or sponsorship</p>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="Service.html">Services</a>
+        <a href="Sponsors.html">Sponsors</a>
+        <a href="Donation.html">Donation</a>
+        <a href="About.html">About Us</a>
+        <a href="Contact.html">Contact Us</a>
+        <a href="Enquiry.html">Enquiry</a>
+    </nav>
+</header>
+
+<main class="enquiry-section">
+    <form id="enquiry-form" onsubmit="return validateEnquiryForm()">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="topic">Enquiry Topic</label>
+        <select id="topic" name="topic" required>
+            <option value="">Select Topic</option>
+            <option value="Services">Services</option>
+            <option value="Volunteer">Volunteer</option>
+            <option value="Sponsor">Sponsorship</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Submit Enquiry</button>
+    </form>
+
+    <div class="social-media">
+        <a href="#"><img src="https://img.icons8.com/color/48/000000/facebook-new.png" alt="Facebook"></a>
+        <a href="#"><img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram"></a>
+        <a href="#"><img src="https://img.icons8.com/color/48/000000/twitter--v1.png" alt="Twitter"></a>
+    </div>
+</main>
+
+<footer>
+    <p>© 2025 RiseHer SA | Contact Us: (012) 876-7432 | Email: risehersa@gmail.com | Powered by Volunteers</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
